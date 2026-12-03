@@ -1,7 +1,7 @@
 url: https://verifapp.oudard-lab.fr/index.php?controller=manager_auth&action=login_form
 status: up
 code: 200
-responseTime: 88
-lastUpdated: 2026-12-02T18:04:14.499Z
+responseTime: 103
+lastUpdated: 2026-12-03T22:01:47.444Z
 startTime: 2026-04-13T13:37:38.589Z
 generator: Upptime <https://github.com/upptime/upptime>
