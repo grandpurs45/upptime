@@ -4,16 +4,16 @@
     "url": "https://cycleboss45.fr/",
     "icon": "heart",
     "slug": "cycleboss45",
-    "status": "up",
+    "status": "down",
     "uptime": "99.71%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.86%",
-    "time": 397,
+    "time": 396,
     "timeDay": 129,
-    "timeWeek": 111,
-    "timeMonth": 112,
+    "timeWeek": 112,
+    "timeMonth": 113,
     "timeYear": 300,
     "dailyMinutesDown": {
       "2026-03-13": 44,
@@ -21,7 +21,8 @@
       "2026-05-03": 105,
       "2026-05-11": 143,
       "2026-05-25": 81,
-      "2026-06-22": 277
+      "2026-06-22": 277,
+      "2026-12-19": 0
     }
   },
   {
@@ -37,8 +38,8 @@
     "uptimeYear": "99.28%",
     "time": 210,
     "timeDay": 112,
-    "timeWeek": 184,
-    "timeMonth": 134,
+    "timeWeek": 190,
+    "timeMonth": 135,
     "timeYear": 210,
     "dailyMinutesDown": {
       "2026-04-30": 238,
@@ -64,8 +65,8 @@
     "uptimeYear": "99.27%",
     "time": 173,
     "timeDay": 104,
-    "timeWeek": 115,
-    "timeMonth": 99,
+    "timeWeek": 118,
+    "timeMonth": 100,
     "timeYear": 173,
     "dailyMinutesDown": {
       "2026-04-17": 43,
